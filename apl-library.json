@@ -1,0 +1,20 @@
+{
+  "name": "buz",
+  "package": "buz",
+  "version": "1.0.0",
+  "title": "مكتبة buz للغة APL",
+  "description": "مكتبة buz للغة APL. كلمات عربية للغة APL تلف حزمة buz.",
+  "entry": "buz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "buz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "buz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-buz"
+}
